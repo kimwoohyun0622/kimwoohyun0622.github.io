@@ -7,6 +7,13 @@ importance: 3
 category: work
 ---
 
+- **Role:** Project lead (수행총괄)
+- **Program:** LINC 3.0
+- **Supported by:** NRF of Korea (한국연구재단), funded by MOE of Korea (교육부)
+- **Period:** Apr 2024 – Nov 2024
+- **Budget:** 30 Mil KRW
+- **In cooperation with:** [Shukran Korea Inc. (주식회사 슈크란코리아)](https://shukrankorea.com/)
+
 ## Cross-cultural Personalized Recommendation
 
 This project develops a personalized recommendation system for Korean food and cosmetic products that reflects users' cultural backgrounds and consumption preferences. In particular, cultural constraints such as Halal requirements can strongly influence purchasing decisions and cannot be adequately captured by conventional rule-based or single-behavior recommendation approaches.

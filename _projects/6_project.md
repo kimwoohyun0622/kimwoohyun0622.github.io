@@ -9,7 +9,9 @@ category: work
 
 Ongoing Project
 
+- **Role:** Project lead (수행총괄)
 - **Program:** Outstanding Young Scientist Grants (Type A) (우수신진연구(유형A))
 - **Supported by:** NRF of Korea (한국연구재단), funded by MSIT of Korea (과학기술정보통신부)
 - **Period:** Mar 2026 – Feb 2029
 - **Budget:** 240 Mil KRW
+- **Demo:** [Video (EN)](https://youtu.be/FED4EXk6UyU), [Video (KR)](https://youtu.be/_CFO8X10gKU), [Hugging Face](https://huggingface.co/spaces/ojlee/CaMol)

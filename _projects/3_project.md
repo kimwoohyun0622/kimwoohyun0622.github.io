@@ -7,6 +7,13 @@ importance: 3
 category: work
 ---
 
+- **Role:** Project lead (수행총괄)
+- **Supported by:** Gyeonggi RISE Project, funded by MOE of Korea (교육부) and Gyeonggi Province (경기도)
+- **Period:** Sep 2025 – Jan 2026
+- **Budget:** 30 Mil KRW
+- **In cooperation with:** [Petobio Co., Ltd. (주식회사 페토바이오)](https://www.petobio.com/)
+- **Demo:** [Video #1](https://youtu.be/ocsC0aRTypg), [Video #2](https://youtu.be/EVntY9QbaHI), [Video #3](https://youtu.be/BR5d5Qm37DI)
+
 Context Compression for Veterinary Knowledge Retrieval
 
 Veterinary LLM systems retrieve information from heterogeneous sources such as clinical records, diagnostic guidelines, disease descriptions, treatment protocols, and veterinary knowledge graphs. However, retrieved evidence often contains redundant or irrelevant information, which can degrade response quality and increase inference cost.

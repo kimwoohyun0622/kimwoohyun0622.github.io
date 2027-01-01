@@ -9,3 +9,5 @@ related_publications: true
 ---
 
 Ongoing Project
+
+- **Role:** Project lead (수행총괄)
