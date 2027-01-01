@@ -22,8 +22,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an undergraduate student at [The Catholic University of Korea](https://www.catholic.ac.kr/en/index.do), majoring in Biomedical Software Engineering with a dual degree in Computational Chemical Engineering (student-designed major).
+Undergraduate Student at [The Catholic University of Korea](https://www.catholic.ac.kr/en/index.do).
 
-My research initially focused on information-theoretic graph representation learning. More recently, my interests have shifted toward understanding and improving reinforcement learning through theoretical frameworks such as information geometry, optimal transport, and the information bottleneck principle. I am particularly interested in applying these insights to reasoning models and Vision-Language-Action (VLA) models.
-
-From 2024 to 2026, I was a member of the [Network Science Lab](https://nslab-cuk.github.io/), where I led the development of domain-specific LLMs for veterinary medicine and construction, as well as a multi-objective structure-based drug design model. I also worked on context compression using the conditional information bottleneck principle.
+I am interested in understanding and improving reinforcement learning through information theory and geometry, with applications to reasoning models and Vision-Language-Action (VLA) models.
