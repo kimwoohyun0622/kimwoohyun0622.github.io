@@ -2,6 +2,7 @@
 layout: page
 title: Graph Neural Network-Driven Small Molecule Immunotherapy for Selective Reprogramming of TNF Signaling (TNF 신호 선택적 재구성을 위한 그래프신경망 기반 저분자 면역치료 전략)
 description: NRF of Korea (한국연구재단) and funded by MSIT of Korea (과학기술정보통신부)
+img: assets/img/NRF_Logo.png
 importance: 5
 category: work
 ---
