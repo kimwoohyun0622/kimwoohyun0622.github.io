@@ -100,6 +100,16 @@ ninja.data = [{
           description: "Shukran Korea Inc. (주식회사 슈크란코리아), NRF of Korea (한국연구재단) and funded by MOE of Korea (교육부)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
+            },},{id: "projects-graph-neural-network-driven-small-molecule-immunotherapy-for-selective-reprogramming-of-tnf-signaling-tnf-신호-선택적-재구성을-위한-그래프신경망-기반-저분자-면역치료-전략",
+          title: 'Graph Neural Network-Driven Small Molecule Immunotherapy for Selective Reprogramming of TNF Signaling (TNF...',
+          description: "NRF of Korea (한국연구재단) and funded by MSIT of Korea (과학기술정보통신부)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
+            },},{id: "projects-environment-conditioned-multi-molecule-causal-learning-for-practical-candidate-material-screening-and-design-환경-조건을-고려한-다중-분자-인과학습-기반-실용적-후보물질-스크리닝-및-설계-모델-개발",
+          title: 'Environment-Conditioned Multi-Molecule Causal Learning for Practical Candidate Material Screening and Design (환경 조건을...',
+          description: "NRF of Korea (한국연구재단) and funded by MSIT of Korea (과학기술정보통신부)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
             },},{
         id: 'social-email',
         title: 'email',
