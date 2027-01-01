@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 
+subtitle:
 profile:
   align: right
   image: profile_pic.jpg
@@ -21,10 +21,9 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-Undergraduate Student at [The Catholic University of Korea](https://www.catholic.ac.kr/en/index.do).
 
-I am currently affiliated with the [Network Science Lab (네트워크 과학 연구실)](https://nslab-cuk.github.io/) as an intern. 
+I am an undergraduate student at [The Catholic University of Korea](https://www.catholic.ac.kr/en/index.do), majoring in Biomedical Software Engineering with a dual degree in Computational Chemical Engineering (student-designed major).
 
-My research interests include Graph Representation Learning, LLMs with Graph-Structured data, AI for Science, and the Underlying Theory of Deep Learning.
+My research initially focused on information-theoretic graph representation learning. More recently, my interests have shifted toward understanding and improving reinforcement learning through theoretical frameworks such as information geometry, optimal transport, and the information bottleneck principle. I am particularly interested in applying these insights to reasoning models and Vision-Language-Action (VLA) models.
 
-I am interested in integrating theoretical insights with model design to solve diverse problems.
+From 2024 to 2026, I was a member of the [Network Science Lab](https://nslab-cuk.github.io/), where I led the development of domain-specific LLMs for veterinary medicine and construction, as well as a multi-objective structure-based drug design model. I also worked on context compression using the conditional information bottleneck principle.
