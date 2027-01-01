@@ -110,6 +110,21 @@ ninja.data = [{
           description: "NRF of Korea (한국연구재단) and funded by MSIT of Korea (과학기술정보통신부)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
+            },},{id: "projects-technical-report-on-adversarial-attacks-against-autonomous-vehicles-자율주행차-적대적-공격-기술보고서-작성",
+          title: 'Technical Report on Adversarial Attacks against Autonomous Vehicles (자율주행차 적대적 공격 기술보고서 작성)...',
+          description: "Telecommunications Technology Association (TTA) (한국정보통신기술협회)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_project/";
+            },},{id: "projects-knowledge-graph-construction-for-65-major-companion-animal-diseases-대표질환-65종에-대한-수의학-지식그래프-구축",
+          title: 'Knowledge Graph Construction for 65 Major Companion Animal Diseases (대표질환 65종에 대한 수의학...',
+          description: "Petobio (페토바이오)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_project/";
+            },},{id: "projects-development-of-gpr-survey-result-analysis-system-gpr-탐사-결과-분석-시스템-연구개발",
+          title: 'Development of GPR Survey Result Analysis System (GPR 탐사 결과 분석 시스템 연구개발)...',
+          description: "Movements Inc. (주식회사 무브먼츠)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_project/";
             },},{
         id: 'social-email',
         title: 'email',
