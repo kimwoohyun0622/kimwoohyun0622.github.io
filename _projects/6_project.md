@@ -5,6 +5,11 @@ description: NRF of Korea (한국연구재단) and funded by MSIT of Korea (과�
 img: assets/img/NRF_Logo.png
 importance: 6
 category: work
+demo_videos:
+  - id: "FED4EXk6UyU"
+    title: "Multi-property structure-based drug design (English)"
+  - id: "_CFO8X10gKU"
+    title: "다중 물성 구조 기반 신약 설계 (한국어)"
 ---
 
 Ongoing Project
@@ -14,4 +19,3 @@ Ongoing Project
 - **Supported by:** NRF of Korea (한국연구재단), funded by MSIT of Korea (과학기술정보통신부)
 - **Period:** Mar 2026 – Feb 2029
 - **Budget:** 240 Mil KRW
-- **Demo:** [Video (EN)](https://youtu.be/FED4EXk6UyU), [Video (KR)](https://youtu.be/_CFO8X10gKU), [Hugging Face](https://huggingface.co/spaces/ojlee/CaMol)

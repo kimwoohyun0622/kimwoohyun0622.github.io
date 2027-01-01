@@ -1,0 +1,45 @@
+<style>
+  .demo-videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.25rem;
+    margin: 1rem 0 2rem;
+  }
+  .demo-video {
+    max-width: 600px;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    background: var(--global-card-bg-color);
+  }
+  .demo-video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
+  .demo-video figcaption {
+    padding: 0.7rem 0.9rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--global-text-color);
+  }
+</style>
+
+<h2>Demo</h2>
+<div class="demo-videos">
+  {% for video in page.demo_videos %}
+    <figure class="demo-video">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/{{ video.id }}"
+        title="{{ video.title | escape }}"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      ></iframe>
+      <figcaption>{{ video.title }}</figcaption>
+    </figure>
+  {% endfor %}
+</div>

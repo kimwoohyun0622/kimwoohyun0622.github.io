@@ -16,6 +16,10 @@ layout: default
 
   <article>
     {{ content }}
+
+    {% if page.demo_videos %}
+      {% include demo_videos.liquid %}
+    {% endif %}
   </article>
 
   {% if page.related_publications %}

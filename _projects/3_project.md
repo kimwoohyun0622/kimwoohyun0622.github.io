@@ -5,6 +5,13 @@ description: Petobio (페토바이오), MOE of Korea (교육부) and Gyeonggi Pr
 img: assets/img/Petobio_Logo.png
 importance: 3
 category: work
+demo_videos:
+  - id: "ocsC0aRTypg"
+    title: "Veterinary diagnostic support – Pneumonia"
+  - id: "EVntY9QbaHI"
+    title: "Veterinary diagnostic support – Luxating patella"
+  - id: "BR5d5Qm37DI"
+    title: "Veterinary diagnostic support – Cataract"
 ---
 
 - **Role:** Project lead (수행총괄)
@@ -12,7 +19,6 @@ category: work
 - **Period:** Sep 2025 – Jan 2026
 - **Budget:** 30 Mil KRW
 - **In cooperation with:** [Petobio Co., Ltd. (주식회사 페토바이오)](https://www.petobio.com/)
-- **Demo:** [Video #1](https://youtu.be/ocsC0aRTypg), [Video #2](https://youtu.be/EVntY9QbaHI), [Video #3](https://youtu.be/BR5d5Qm37DI)
 
 Context Compression for Veterinary Knowledge Retrieval
 

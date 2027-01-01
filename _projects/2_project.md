@@ -5,7 +5,11 @@ description: Petobio (페토바이오), MOE of Korea (교육부) and Gyeonggi Pr
 img: assets/img/Petobio_Logo.png
 importance: 2
 category: work
-giscus_comments: true
+demo_videos:
+  - id: "lASkJRYXzIs"
+    title: "Clinical study report table generation #1"
+  - id: "WaW3VXmU0KQ"
+    title: "Clinical study report table generation #2"
 ---
 
 - **Role:** Project lead (수행총괄)
@@ -13,4 +17,3 @@ giscus_comments: true
 - **Period:** Jun 2026 – Dec 2026
 - **Budget:** 30 Mil KRW
 - **In cooperation with:** [Petobio Co., Ltd. (주식회사 페토바이오)](https://www.petobio.com/)
-- **Demo:** [Video #1](https://youtu.be/lASkJRYXzIs), [Video #2](https://youtu.be/WaW3VXmU0KQ)
